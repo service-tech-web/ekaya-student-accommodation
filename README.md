@@ -1,2 +1,2 @@
-# phumelela-student-accommodation-system
+# Ekaya-student-accommodation-system
 Fullstack

@@ -1,7 +1,7 @@
 {
   "name": "ekhaya-backend",
   "version": "1.0.0",
-  "description": "Backend for Phumelela Student Residence — handles Apply, Reserve, and Contact form submissions",
+  "description": "Backend for Ekaya Student Residence — handles Apply, Reserve, and Contact form submissions",
   "main": "server.js",
   "type": "module",
   "scripts": {

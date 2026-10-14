@@ -6,7 +6,7 @@ import '../../admin.css';
 
 const BASE = (import.meta.env.VITE_API_URL || 'http://127.0.0.1:3000').replace(/\/+$/, '');
 const API_URL = `${BASE}/api`;
-const KEY_STORE = 'phumelela_admin_key';
+const KEY_STORE = 'ekaya_admin_key';
 
 // Which database columns go in each table, in the same order as the <th> cells.
 const COLUMNS = {
