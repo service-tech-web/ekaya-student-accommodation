@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <title>Rooms | Ekhaya Student Accommodation</title>
+
+  <link href="https://api.fontshare.com/v2/css?f[]=outfit@100,300,400,500,600,700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <div id="header-placeholder"></div>
+
+  <main class="rooms">
+    <div class="container">
+
+      <!-- Page intro -->
+      <header class="rooms-intro">
+        <h1>Rooms and shared spaces</h1>
+        <p>
+          Take a look around before you apply. These photos show the rooms,
+          shared areas and facilities at Ekhaya Student Accommodation.
+        </p>
+
+        <nav class="rooms-nav" aria-label="Jump to a section">
+          <a href="#bedrooms">Bedrooms</a>
+          <a href="#shared-spaces">Shared spaces</a>
+          <a href="#building">Building and gym</a>
+        </nav>
+      </header>
+
+      <!--
+        HOW TO ADD MORE PHOTOS:
+        Copy one whole <figure>...</figure> block, paste it inside the group
+        it belongs to, then change the image path, the alt text and the caption.
+      -->
+
+      <!-- Bedrooms -->
+      <section class="rooms-group rooms-group--bedrooms" id="bedrooms" aria-labelledby="bedrooms-title">
+        <div class="rooms-group-head">
+          <h2 id="bedrooms-title">Bedrooms</h2>
+          <p>Choose a single room or share a twin room. The twin rooms have desks for studying.</p>
+        </div>
+
+        <div class="rooms-grid">
+          <figure>
+            <img src="/bed-room-1.jpeg" alt="Single room with teal wall" loading="lazy" />
+            <figcaption>Single room</figcaption>
+          </figure>
+
+          <figure>
+            <img src="/bed-room-3.jpeg" alt="Twin room with desks" loading="lazy" />
+            <figcaption>Single room</figcaption>
+          </figure>
+
+          <figure>
+            <img src="/study-table.jpeg" alt="Twin room with desks" loading="lazy" />
+            <figcaption>Study Table</figcaption>
+          </figure>
+
+          <figure>
+            <img src="/bed-room-2.jpeg" alt="Twin room with desks" loading="lazy" />
+            <figcaption>Single room</figcaption>
+          </figure>
+
+          <figure>
+            <img src="/double.jpeg" alt="Twin room with desks" loading="lazy" />
+            <figcaption>Twin room</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Shared spaces -->
+      <section class="rooms-group rooms-group--shared" id="shared-spaces" aria-labelledby="shared-title">
+        <div class="rooms-group-head">
+          <h2 id="shared-title">Shared spaces</h2>
+          <p>Places to relax, cook and get to know other students.</p>
+        </div>
+
+        <div class="rooms-grid">
+          <figure>
+            <img src="/study-room.jpeg" alt="Shared lounge area" loading="lazy" />
+            <figcaption>Shared Study</figcaption>
+          </figure>
+
+          <figure>
+            <img src="/kitchen-2.jpeg" alt="Kitchenette" loading="lazy" />
+            <figcaption>Kitchenette</figcaption>
+          </figure>
+
+          <figure>
+            <!-- NOTE: this is still the kitchenette photo. Swap in the bathroom photo file. -->
+            <img src="/shower.jpeg" alt="Bathroom" loading="lazy" />
+            <figcaption>Bathroom</figcaption>
+          </figure>
+
+          <figure>
+            <!-- NOTE: this is still the kitchenette photo. Swap in the bathroom photo file. -->
+            <img src="/bath.jpeg" alt="Bathroom" loading="lazy" />
+            <figcaption>Bathroom</figcaption>
+          </figure>
+
+          <figure>
+            <!-- NOTE: this is still the kitchenette photo. Swap in the bathroom photo file. -->
+            <img src="/tv-room.jpeg" alt="Bathroom" loading="lazy" />
+            <figcaption>TV Room</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Building and gym -->
+      <section class="rooms-group rooms-group--building" id="building" aria-labelledby="building-title">
+        <div class="rooms-group-head">
+          <h2 id="building-title">Building and gym</h2>
+          <p>The entrance to the building and the gym on site.</p>
+        </div>
+
+        <div class="rooms-grid">
+          <figure>
+            <img src="/front.jpeg" alt="Ekhaya building entrance" loading="lazy" />
+            <figcaption>Building entrance</figcaption>
+          </figure>
+
+           <figure>
+            <img src="/recep.jpg" alt="Ekhaya building entrance" loading="lazy" />
+            <figcaption>Reception</figcaption>
+          </figure>
+
+          <figure>
+            <img src="/Advanced.jpeg" alt="On-site gym" loading="lazy" />
+            <figcaption>Gym</figcaption>
+          </figure>
+
+          <figure>
+            <img src="/game.jpeg" alt="On-site gym" loading="lazy" />
+            <figcaption>Game</figcaption>
+          </figure>
+
+          <figure>
+            <img src="/Running-machine.jpeg" alt="On-site gym" loading="lazy" />
+            <figcaption>Running Machine</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Call to action -->
+      <section class="rooms-cta" aria-labelledby="cta-title">
+        <div>
+          <h2 id="cta-title">Ready to move in?</h2>
+          <p>Reserve a room, or send us your application.</p>
+        </div>
+        <div class="rooms-cta-actions">
+          <a class="btn" href="/reserve.html">Reserve a room</a>
+          <a class="sec-btn" href="/apply.html">Apply now</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script type="module" src="./src/rooms.js"></script>
+</body>
+</html>

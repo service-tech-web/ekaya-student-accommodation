@@ -1,0 +1,216 @@
+/* ============================================
+   CONTACT PAGE HERO
+   ============================================ */
+
+.page-hero {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: var(--background);
+  margin-top: 4rem;
+}
+
+.page-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url("/recep.jpg");
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.5);
+  z-index: -2;
+}
+
+.page-hero-rings {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 240px;
+  height: 240px;
+  z-index: -1;
+}
+
+.page-hero-rings svg {
+  width: 100%;
+  height: 100%;
+}
+
+.page-hero-title {
+  font-size: var(--size-5xl);
+  font-weight: 700;
+  text-align: center;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 768px) {
+  .page-hero {
+    min-height: 70vh;
+  }
+
+  .page-hero-rings {
+    width: 420px;
+    height: 420px;
+  }
+
+  .page-hero-title {
+    font-size: var(--size-10xl);
+  }
+}
+
+/* ============================================
+   GET IN TOUCH
+   ============================================ */
+
+.touch {
+  padding-block: 3rem 4rem;
+}
+
+.touch-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  align-items: center;
+  text-align: center;
+}
+
+.touch-heading {
+  color: var(--primary);
+  font-size: var(--size-8xl);
+  font-weight: 800;
+}
+
+.touch-text {
+  font-size: var(--size-xl);
+  max-width: 40ch;
+  margin-top: 0.75rem;
+}
+
+.touch-icon {
+  width: 20rem;
+  margin-top: 1.5rem;
+}
+
+.touch-right {
+  width: 100%;
+  max-width: 500px;
+}
+
+.touch-logo {
+  height: 4rem;
+  margin-bottom: 1.25rem;
+}
+
+.contact-card {
+  background-color: var(--primary);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-card input,
+.contact-card textarea {
+  width: 100%;
+  border: none;
+  border-radius: 40px;
+  padding: 0.9em 1.25em;
+  font-size: var(--size-sm);
+  color: var(--text-primary);
+  background-color: var(--background);
+}
+
+.contact-card textarea {
+  border-radius: 20px;
+  min-height: 100px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.contact-card input::placeholder,
+.contact-card textarea::placeholder {
+  color: var(--text-secondary);
+}
+
+.contact-card input:focus,
+.contact-card textarea:focus {
+  outline: 2px solid var(--background);
+  outline-offset: 2px;
+}
+
+.contact-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9em 1em;
+  background-color: var(--background);
+  color: var(--text-primary);
+  border: none;
+  border-radius: 40px;
+  font-weight: 600;
+  font-size: var(--size-sm);
+  letter-spacing: 0.03em;
+  cursor: pointer;
+}
+
+.contact-submit svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Error state — same pattern as the Apply page */
+.contact-card .form-field.has-error input,
+.contact-card .form-field.has-error textarea {
+  outline: 2px solid var(--error);
+}
+
+.contact-card .error-message {
+  display: none;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: -0.5rem;
+  padding-left: 0.5rem;
+  color: var(--background);
+  font-size: var(--size-xs);
+}
+
+.contact-card .form-field.has-error .error-message {
+  display: flex;
+}
+
+.contact-card .error-message svg {
+  width: 0.9rem;
+  height: 0.9rem;
+  flex-shrink: 0;
+}
+
+@media (min-width: 1024px) {
+  .touch-inner {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    text-align: left;
+    gap: 2.5rem;
+  }
+
+  .touch-left {
+    max-width: 600px;
+  }
+
+  .touch-icon {
+    margin-left: 0;
+  }
+
+  .touch-right {
+    flex-shrink: 0;
+  }
+}

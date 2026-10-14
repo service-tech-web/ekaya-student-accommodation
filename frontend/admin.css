@@ -1,0 +1,213 @@
+/* Brand colours. admin.js only loads this file, so they are defined here
+   as well; if the global styles are present they have the same values. */
+:root {
+  --primary: #017dc6;
+  --primary-dark: #2FB3A6;
+  --primary-tint: #FFF7ED;
+}
+
+.admin-page,
+.admin-login {
+  font-family: 'Outfit', sans-serif;
+}
+
+.admin-page {
+  min-height: 100vh;
+  padding: 2rem 1.5rem 4rem;
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+.admin-header h1 {
+  font-size: var(--size-3xl, 2.25rem);
+  font-weight: 700;
+}
+
+.admin-header p {
+  color: var(--text-secondary, #93998F);
+  margin-top: 0.25rem;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 2rem;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.admin-tab {
+  padding: 0.75rem 1.25rem;
+  border: none;
+  background: none;
+  font-weight: 600;
+  font-size: var(--size-sm, 0.875rem);
+  color: var(--text-secondary, #93998F);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.admin-tab:hover {
+  color: var(--primary);
+}
+
+.admin-tab.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+.admin-panel {
+  display: none;
+  margin-top: 1.5rem;
+}
+
+.admin-panel.active {
+  display: block;
+}
+
+.admin-status {
+  font-size: var(--size-sm, 0.875rem);
+  color: var(--text-secondary, #93998F);
+  margin-bottom: 1rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--size-sm, 0.875rem);
+}
+
+thead {
+  background-color: var(--primary-tint);
+}
+
+th {
+  color: #7C2D12;
+  font-weight: 600;
+  border-bottom: 2px solid var(--primary);
+}
+
+th, td {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  white-space: nowrap;
+}
+
+td {
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+tbody tr {
+  border-top: 1px solid #eee;
+}
+
+tbody tr:hover {
+  background-color: var(--primary-tint);
+}
+
+/* ---------- Sign-in screen ---------- */
+
+.admin-login {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem 1.5rem;
+}
+
+.admin-login h1 {
+  font-size: var(--size-3xl, 2.25rem);
+  font-weight: 700;
+}
+
+.admin-login form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 360px;
+  padding: 1.5rem;
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+}
+
+.admin-login label {
+  font-weight: 600;
+  font-size: var(--size-sm, 0.875rem);
+}
+
+.admin-login input {
+  padding: 0.75rem 1rem;
+  border: 1.5px solid #a19d9d;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #1c1917;
+  font: inherit;
+}
+
+.admin-login input:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+
+.admin-login .admin-status {
+  min-height: 1.25rem;
+  margin-bottom: 0;
+}
+
+/* ---------- Sign-out button ---------- */
+
+.admin-header .sec-btn {
+  margin-top: 1rem;
+}
+
+/* ---------- Buttons ---------- */
+
+.admin-login .btn {
+  padding: 0.9em 1em;
+  background-color: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 40px;
+  font: inherit;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+}
+
+.admin-login .btn:hover {
+  background-color: var(--primary-dark);
+}
+
+.admin-header .sec-btn {
+  padding: 0.6em 1.4em;
+  background-color: transparent;
+  color: var(--primary);
+  border: 1.5px solid var(--primary);
+  border-radius: 40px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-header .sec-btn:hover {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+.admin-login .btn:focus-visible,
+.admin-header .sec-btn:focus-visible,
+.admin-tab:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}

@@ -1,0 +1,181 @@
+/* ============================================
+   ROOMS PAGE
+   ============================================ */
+
+.rooms {
+  /* The accent follows your site's main colour variable.
+     If yours has a different name, change --primary below. */
+  --rooms-accent: var(--primary, #1D6BA6);
+
+  /* Colours taken from the Ekhaya logo roofs, one per photo group */
+  --rooms-blue: #1D6BA6;
+  --rooms-yellow: #EDB23F;
+  --rooms-teal: #2FB3A6;
+
+  --rooms-ink: #353C48;
+  --rooms-muted: #586070;
+  --rooms-line: #dfe3e8;
+  --rooms-surface: #f4f6f8;
+
+  padding-block: 2rem 4rem;
+  margin-top: 5rem;
+}
+
+/* ---------- Intro ---------- */
+
+.rooms-intro {
+  max-width: 42rem;
+}
+
+.rooms-intro h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--rooms-ink);
+}
+
+.rooms-intro p {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--rooms-muted);
+}
+
+.rooms-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.rooms-nav a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 1.5px solid var(--rooms-line);
+  border-radius: 999px;
+  color: var(--rooms-ink);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.rooms-nav a:hover {
+  border-color: var(--rooms-accent);
+  color: var(--rooms-accent);
+}
+
+/* ---------- Photo groups ---------- */
+
+.rooms-group {
+  margin-top: 3rem;
+  scroll-margin-top: 6rem;
+}
+
+.rooms-group--bedrooms { --group: var(--rooms-blue); }
+.rooms-group--shared   { --group: var(--rooms-yellow); }
+.rooms-group--building { --group: var(--rooms-teal); }
+
+.rooms-group-head {
+  margin-bottom: 1.5rem;
+  padding-left: 1rem;
+  border-left: 0.4rem solid var(--group);
+}
+
+.rooms-group-head h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--rooms-ink);
+}
+
+.rooms-group-head p {
+  margin: 0;
+  max-width: 36rem;
+  line-height: 1.5;
+  color: var(--rooms-muted);
+}
+
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: 1.25rem;
+}
+
+.rooms-grid figure {
+  margin: 0;
+}
+
+.rooms-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+  background: var(--rooms-surface);
+}
+
+.rooms-nav a:focus-visible {
+  outline: 3px solid var(--rooms-accent);
+  outline-offset: 3px;
+}
+
+.rooms-grid figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9375rem;
+  color: var(--rooms-muted);
+}
+
+/* ---------- Call to action ---------- */
+
+.rooms-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 4rem;
+  padding: 1.75rem;
+  border: 1px solid var(--rooms-line);
+  border-radius: 14px;
+  background: var(--rooms-surface);
+}
+
+.rooms-cta h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--rooms-ink);
+}
+
+.rooms-cta p {
+  margin: 0;
+  color: var(--rooms-muted);
+}
+
+.rooms-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* ---------- Larger screens ---------- */
+
+@media (min-width: 768px) {
+  .rooms {
+    padding-block: 5rem 5rem;
+  }
+
+  .rooms-group {
+    margin-top: 4rem;
+  }
+
+  .rooms-grid {
+    gap: 1.5rem;
+  }
+
+  .rooms-cta {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 2.5rem;
+  }
+}
